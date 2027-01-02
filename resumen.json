@@ -1,0 +1,18 @@
+{
+ "generado": "2027-01-02T09:36+01:00",
+ "viajes_por_fuente": {
+  "cta": 20553,
+  "alsa": 62
+ },
+ "detalle": {
+  "alsa_total": 32438,
+  "alsa_descartados_que_pasan_por_asturias": 130,
+  "alsa_oviedo_madrid": 37,
+  "alsa_asturias": 25
+ },
+ "avisos": [],
+ "paradas": 3431,
+ "lineas": 551,
+ "patrones": 3579,
+ "viajes": 20615
+}
